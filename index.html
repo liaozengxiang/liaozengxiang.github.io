@@ -1,2 +1,404 @@
-<h1>It works</h1>
-<h3>By Liaozengxiang</h3>
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="祥祥 (liaozengxiang) 的 GitHub 个人展示主页 —— 为编写优质的代码而奋斗。聚焦 C++、网络与音视频服务、桌面应用及全栈工程实践。" />
+  <meta name="theme-color" content="#0B1120" />
+  <title>祥祥 · liaozengxiang | Developer Showcase</title>
+  <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Noto+Sans+SC:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main">跳到主要内容</a>
+
+  <!-- Ambient background grid & glow -->
+  <div class="bg-canvas" aria-hidden="true">
+    <div class="bg-grid"></div>
+    <div class="bg-glow bg-glow-1"></div>
+    <div class="bg-glow bg-glow-2"></div>
+  </div>
+
+  <!-- Floating Navigation -->
+  <header class="site-header">
+    <nav class="navbar" aria-label="主导航">
+      <a class="brand" href="#top">
+        <span class="brand-mark" aria-hidden="true">L</span>
+        <span class="brand-text">liaozengxiang</span>
+      </a>
+
+      <div class="nav-links" id="nav-links">
+        <a href="#overview">概览</a>
+        <a href="#projects">项目作品</a>
+        <a href="#journey">技术轨迹</a>
+        <a href="#connect">联系</a>
+      </div>
+
+      <div class="nav-actions">
+        <button
+          type="button"
+          class="icon-btn"
+          id="theme-toggle"
+          aria-label="切换深色或浅色主题"
+          title="切换主题"
+        >
+          <svg class="icon icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+          </svg>
+          <svg class="icon icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"></path>
+          </svg>
+        </button>
+
+        <a
+          class="btn btn-sm btn-primary nav-github-btn"
+          href="https://github.com/liaozengxiang"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          <svg class="icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0 1 12 6.844a9.59 9.59 0 0 1 2.504.337c1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.02 10.02 0 0 0 22 12.017C22 6.484 17.522 2 12 2Z"></path>
+          </svg>
+          <span>GitHub</span>
+        </a>
+
+        <button
+          type="button"
+          class="icon-btn mobile-menu-btn"
+          id="menu-toggle"
+          aria-label="打开导航菜单"
+          aria-expanded="false"
+          aria-controls="mobile-drawer"
+        >
+          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <line x1="4" y1="7" x2="20" y2="7"></line>
+            <line x1="4" y1="12" x2="20" y2="12"></line>
+            <line x1="4" y1="17" x2="20" y2="17"></line>
+          </svg>
+        </button>
+      </div>
+    </nav>
+
+    <div class="mobile-drawer" id="mobile-drawer" hidden>
+      <a href="#overview">概览</a>
+      <a href="#projects">项目作品</a>
+      <a href="#journey">技术轨迹</a>
+      <a href="#connect">联系</a>
+      <a href="https://github.com/liaozengxiang" target="_blank" rel="noopener noreferrer">GitHub 主页 ↗</a>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- Hero Section -->
+    <section id="top" class="hero container">
+      <div class="hero-content">
+        <div class="hero-eyebrow">
+          <span class="status-dot" aria-hidden="true"></span>
+          <span>GitHub Since 2014 · @liaozengxiang</span>
+        </div>
+
+        <div class="hero-identity">
+          <img
+            id="profile-avatar"
+            class="avatar"
+            src="https://avatars.githubusercontent.com/u/10222537?v=4"
+            alt="祥祥的 GitHub 头像"
+            width="84"
+            height="84"
+            loading="eager"
+          />
+          <div>
+            <h1 class="hero-title">
+              你好，我是 <span class="gradient-text">祥祥</span>
+              <span class="hero-handle">/ Lory</span>
+            </h1>
+            <p class="hero-bio" id="profile-bio">为编写优质的代码而奋斗！</p>
+          </div>
+        </div>
+
+        <p class="hero-lead">
+          长期深耕 <strong>C / C++ 系统研发</strong>、<strong>网络通信与音视频流媒体架构</strong>，同时也持续探索现代 Web 应用与高效工程工具链。这里集中展示我的开源代码实验、技术栈沉淀与线上站点入口。
+        </p>
+
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#projects">
+            <span>浏览开源项目</span>
+            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M5 12h14"></path>
+              <path d="m12 5 7 7-7 7"></path>
+            </svg>
+          </a>
+          <a class="btn btn-secondary" href="https://www.moodwu.com" target="_blank" rel="noopener noreferrer">
+            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="12" cy="12" r="10"></circle>
+              <path d="M2 12h20"></path>
+              <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10Z"></path>
+            </svg>
+            <span>访问 moodwu.com</span>
+          </a>
+        </div>
+      </div>
+
+      <!-- Interactive Terminal Card -->
+      <aside class="hero-terminal" aria-label="开发者档案代码片段">
+        <div class="terminal-bar">
+          <div class="terminal-dots" aria-hidden="true">
+            <span></span><span></span><span></span>
+          </div>
+          <span class="terminal-title">profile.ts</span>
+          <button type="button" class="copy-btn" id="copy-profile-btn" aria-label="复制开发者配置">
+            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect>
+              <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
+            </svg>
+            <span id="copy-profile-label">复制</span>
+          </button>
+        </div>
+        <pre class="terminal-code"><code id="profile-snippet"><span class="tok-kw">export const</span> <span class="tok-var">developer</span> = {
+  <span class="tok-key">name</span>: <span class="tok-str">"祥祥 (Lory)"</span>,
+  <span class="tok-key">github</span>: <span class="tok-str">"@liaozengxiang"</span>,
+  <span class="tok-key">website</span>: <span class="tok-str">"https://www.moodwu.com"</span>,
+  <span class="tok-key">motto</span>: <span class="tok-str">"为编写优质的代码而奋斗！"</span>,
+  <span class="tok-key">coreStack</span>: [
+    <span class="tok-str">"C / C++"</span>,
+    <span class="tok-str">"Network &amp; RPC"</span>,
+    <span class="tok-str">"Media Streaming"</span>,
+    <span class="tok-str">"Full-Stack Web"</span>
+  ],
+  <span class="tok-key">codingSince</span>: <span class="tok-num">2014</span>
+};</code></pre>
+      </aside>
+    </section>
+
+    <!-- Bento Overview Grid -->
+    <section id="overview" class="section container">
+      <div class="section-head">
+        <div>
+          <span class="section-tag">OVERVIEW</span>
+          <h2 class="section-title">核心能力与开源概览</h2>
+        </div>
+        <span class="sync-badge" id="sync-status" aria-live="polite">
+          <span class="sync-dot" aria-hidden="true"></span>
+          GitHub 数据已就绪
+        </span>
+      </div>
+
+      <div class="bento-grid">
+        <!-- Stat 1 -->
+        <article class="bento-card stat-card">
+          <div class="card-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"></path>
+              <path d="M9 18c-4.51 2-5-2-7-2"></path>
+            </svg>
+          </div>
+          <div class="stat-value" id="stat-repos">12</div>
+          <div class="stat-label">公开仓库</div>
+          <p class="stat-sub">涵盖原创项目与技术源码研究</p>
+        </article>
+
+        <!-- Stat 2 -->
+        <article class="bento-card stat-card">
+          <div class="card-icon card-icon-amber">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon>
+            </svg>
+          </div>
+          <div class="stat-value" id="stat-stars">11</div>
+          <div class="stat-label">累计 Stars</div>
+          <p class="stat-sub">Tank 与 TaiJie 等经典 C++ 作品</p>
+        </article>
+
+        <!-- Stat 3 -->
+        <article class="bento-card stat-card">
+          <div class="card-icon card-icon-sky">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="12" cy="12" r="10"></circle>
+              <polyline points="12 6 12 12 16 14"></polyline>
+            </svg>
+          </div>
+          <div class="stat-value" id="stat-years">12+</div>
+          <div class="stat-label">GitHub 历程</div>
+          <p class="stat-sub">始于 2014 年 12 月的代码沉淀</p>
+        </article>
+
+        <!-- Philosophy Card -->
+        <article class="bento-card philosophy-card">
+          <div class="card-header-row">
+            <span class="pill">工程信条</span>
+            <svg class="icon-muted" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <polyline points="16 18 22 12 16 6"></polyline>
+              <polyline points="8 6 2 12 8 18"></polyline>
+            </svg>
+          </div>
+          <h3>简洁、可靠、贴近底层</h3>
+          <p>
+            关注代码可读性与工程可维护性，重视从网络套接字、异步事件循环、音视频协议到用户界面的端到端实现细节。
+          </p>
+        </article>
+
+        <!-- Tech Stack Bento -->
+        <article class="bento-card stack-card">
+          <div class="card-header-row">
+            <span class="pill">技术图谱</span>
+            <span class="muted-text">从系统底层到现代 Web</span>
+          </div>
+          <div class="stack-groups">
+            <div class="stack-group">
+              <h4>系统与网络</h4>
+              <div class="tag-list">
+                <span class="tag">C / C++</span>
+                <span class="tag">Socket / AIO</span>
+                <span class="tag">Tars RPC</span>
+                <span class="tag">跨平台基础库</span>
+              </div>
+            </div>
+            <div class="stack-group">
+              <h4>音视频与客户端</h4>
+              <div class="tag-list">
+                <span class="tag">RTSP / RTP / RTMP</span>
+                <span class="tag">HLS / MP4</span>
+                <span class="tag">Duilib / LibUIDK</span>
+                <span class="tag">MFC / Win32</span>
+              </div>
+            </div>
+            <div class="stack-group">
+              <h4>Web 与工程化</h4>
+              <div class="tag-list">
+                <span class="tag">HTML5 / CSS3</span>
+                <span class="tag">JavaScript</span>
+                <span class="tag">Google Styleguide</span>
+                <span class="tag">GitHub Pages</span>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- Spotlight Card -->
+        <article class="bento-card spotlight-card">
+          <div class="card-header-row">
+            <span class="pill pill-accent">代表作品</span>
+            <a class="inline-link" href="https://github.com/liaozengxiang/Tank" target="_blank" rel="noopener noreferrer">
+              查看仓库
+              <svg class="icon-xs" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M7 17 17 7"></path>
+                <path d="M7 7h10v10"></path>
+              </svg>
+            </a>
+          </div>
+          <h3>《坦克大战 1999》双人网络版</h3>
+          <p>
+            使用 C++ 重现经典 FC 坦克大战游戏机制，结合网络联机对战实现实时状态同步，是个人最受欢迎的早期开源作品（10 Stars / 3 Forks）。
+          </p>
+          <div class="spotlight-meta">
+            <span class="lang-badge"><span class="lang-dot" style="--dot:#f34b7d"></span>C++</span>
+            <span class="meta-item">双人联机</span>
+            <span class="meta-item">经典复刻</span>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Projects Showcase -->
+    <section id="projects" class="section container">
+      <div class="section-head section-head-wrap">
+        <div>
+          <span class="section-tag">REPOSITORIES</span>
+          <h2 class="section-title">开源仓库与技术探索</h2>
+        </div>
+
+        <div class="filter-bar" role="tablist" aria-label="项目分类筛选">
+          <button type="button" class="filter-btn is-active" data-filter="original" role="tab" aria-selected="true">
+            原创项目
+          </button>
+          <button type="button" class="filter-btn" data-filter="fork" role="tab" aria-selected="false">
+            技术关注 (Fork)
+          </button>
+          <button type="button" class="filter-btn" data-filter="all" role="tab" aria-selected="false">
+            全部仓库
+          </button>
+        </div>
+      </div>
+
+      <div class="projects-grid" id="projects-grid">
+        <!-- Populated by app.js with immediate fallback data and live GitHub refresh -->
+      </div>
+    </section>
+
+    <!-- Engineering Journey -->
+    <section id="journey" class="section container">
+      <div class="section-head">
+        <div>
+          <span class="section-tag">JOURNEY</span>
+          <h2 class="section-title">技术演进轨迹</h2>
+        </div>
+      </div>
+
+      <div class="timeline-grid">
+        <article class="timeline-card">
+          <span class="timeline-year">2014 — 2016</span>
+          <h3>游戏开发与 Windows 界面</h3>
+          <p>
+            开启 GitHub 开源旅程，完成 C++ 版《坦克大战 1999》双人网络对战复刻，并实践桌面端皮肤界面框架与图形渲染。
+          </p>
+        </article>
+        <article class="timeline-card">
+          <span class="timeline-year">2018 — 2019</span>
+          <h3>基础类库、RPC 与流媒体</h3>
+          <p>
+            构建个人基础类库 <code>LFC</code> 与纸牌游戏 <code>TaiJie</code>，同时深入研究跨平台系统调用封装、<code>Tars</code> 高性能 RPC 及 <code>media-server</code> 流媒体协议栈。
+          </p>
+        </article>
+        <article class="timeline-card">
+          <span class="timeline-year">2021 — 2026</span>
+          <h3>工程规范与现代 Web 实践</h3>
+          <p>
+            注重代码风格统一与工程质量，搭建个人站点 <a href="https://www.moodwu.com" target="_blank" rel="noopener noreferrer">moodwu.com</a> 与 GitHub Pages 展示主页，持续打磨端到端产品体验。
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <!-- Contact / Connect CTA -->
+    <section id="connect" class="section container">
+      <div class="connect-banner">
+        <div class="connect-copy">
+          <span class="section-tag">CONNECT</span>
+          <h2>一起交流技术与工程实践</h2>
+          <p>
+            如果你对 C++ 系统开发、音视频通信或开源工具感兴趣，欢迎通过 GitHub 或个人站点与我联系。
+          </p>
+        </div>
+        <div class="connect-actions">
+          <a class="btn btn-primary" href="https://github.com/liaozengxiang" target="_blank" rel="noopener noreferrer">
+            <svg class="icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0 1 12 6.844a9.59 9.59 0 0 1 2.504.337c1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.02 10.02 0 0 0 22 12.017C22 6.484 17.522 2 12 2Z"></path>
+            </svg>
+            <span>GitHub 主页</span>
+          </a>
+          <a class="btn btn-secondary" href="https://www.moodwu.com" target="_blank" rel="noopener noreferrer">
+            <span>moodwu.com</span>
+            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M7 17 17 7"></path>
+              <path d="M7 7h10v10"></path>
+            </svg>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer container">
+    <div class="footer-inner">
+      <p>© <span id="year-now">2026</span> 祥祥 (liaozengxiang) · Hosted on GitHub Pages</p>
+      <a class="back-top" href="#top">回到顶部 ↑</a>
+    </div>
+  </footer>
+
+  <script src="./app.js" defer></script>
+</body>
+</html>
